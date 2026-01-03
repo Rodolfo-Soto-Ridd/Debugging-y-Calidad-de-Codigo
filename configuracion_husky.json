@@ -1,0 +1,12 @@
+{
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix",           // Lint y auto-fix
+      "prettier --write",       // Formateo automático
+      "jest --findRelatedTests" // Tests relacionados
+    ],
+    "*.{json,css,md}": [
+      "prettier --write"        // Solo formateo
+    ]
+  }
+}

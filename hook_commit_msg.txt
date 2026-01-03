@@ -1,0 +1,21 @@
+# Crear hook
+npx husky add .husky/commit-msg "npx --no -- commitlint --edit \$1"
+
+# Instalar commitlint
+npm install --save-dev @commitlint/cli @commitlint/config-conventional
+
+# commitlint.config.js
+module.exports = {
+  extends: ['@commitlint/config-conventional'],
+  rules: {
+    'type-enum': [2, 'always', [
+      'feat',     // Nueva funcionalidad
+      'fix',      // Corrección de bug
+      'docs',     // Documentación
+      'style',    // Formateo
+      'refactor', // Refactorización
+      'test',     // Tests
+      'chore'     // Mantenimiento
+    ]]
+  }
+};

@@ -1,0 +1,8 @@
+# Instalar Husky y lint-staged
+npm install --save-dev husky lint-staged
+
+# Inicializar Husky
+npx husky install
+
+# Crear hook de pre-commit
+npx husky add .husky/pre-commit "npx lint-staged"

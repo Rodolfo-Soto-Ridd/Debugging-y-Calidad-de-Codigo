@@ -1,0 +1,8 @@
+# Instalar ESLint
+npm install --save-dev eslint
+
+# Inicializar configuración
+npx eslint --init
+
+# O instalar preset específico
+npm install --save-dev @eslint/js eslint-config-standard
